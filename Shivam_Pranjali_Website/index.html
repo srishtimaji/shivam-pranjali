@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#741b20">
+<meta name="description" content="The wedding invitation of Shivam Mishra and Pranjali Tiwari, 29 January 2027, Sun Palace Marriage Hall, Bhilai.">
+<title>Shivam &amp; Pranjali | Wedding Invitation</title>
+<link rel="preload" as="image" href="assets/artboard-1.webp">
+<link rel="preload" as="image" href="assets/artboard-2.webp">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{
+  --gate:url('assets/artboard-1.webp');
+  --hero:url('assets/artboard-2.webp');
+  --wine:#85191d;--gold:#c49745;--cream:#fffaf3;
+  --shell-width: min(100vw,calc(100vh * .5625),600px);
+  --shell-width: min(100vw,calc(100dvh * .5625),600px);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#571615}
+body{margin:0;background:radial-gradient(ellipse at top,#8b3025 0,#581616 52%,#340d0f 100%);color:var(--wine);font-family:Georgia,'Times New Roman',serif}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit}
+a{color:inherit}
+.sr-only{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:fixed;z-index:99;left:12px;top:12px;transform:translateY(-200%);background:#fff;padding:12px;color:#631819}
+.skip-link:focus{transform:none}
+.invitation{width:var(--shell-width);margin:auto;box-shadow:0 0 65px #22060688;background:#f7efe8}
+.board{position:relative;width:100%;aspect-ratio:9/16;overflow:hidden;margin:0;isolation:isolate}
+.board img{display:block;width:100%;height:100%;object-fit:contain}
+.board-2{background:#a66b43}
+.details{background:#f7f1ec}
+.scroll-link{position:absolute;left:20.5%;top:91.3%;width:59%;height:6.6%;border-radius:100px;text-decoration:none;z-index:2;display:block}
+.scroll-link:hover{background:#fff2}
+.scroll-link:focus-visible,.map-link:focus-visible,.phone:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px #8d1b1b}
+.map-link{
+  position:absolute;left:50%;top:76.6%;transform:translate(-50%,-50%);width:max-content;max-width:85%;
+  min-height:24px;max-height:32px;height:4%;display:flex;align-items:center;justify-content:center;
+  padding:5px 13px;border-radius:100px;border:1px solid #a28855;background:#fffaf4e8;
+  font-family:system-ui,sans-serif;font-weight:650;font-size:clamp(10px,2.6vw,15px);text-decoration:none;line-height:1.15;white-space:nowrap;color:#8c2421;
+  box-shadow:0 3px 9px #986d4b16;
+}
+.map-link:hover{background:#f4e2bb}
+.countdown[hidden]{display:none}.countdown{
+  position:absolute;top:78.15%;left:15%;width:70%;text-align:center;display:flex;justify-content:center;align-items:center;gap:8px;
+  color:#8e2023;font-size:clamp(10px,2.8vw,17px);font-family:Georgia,'Times New Roman',serif;letter-spacing:.02em;
+}
+.countdown::before,.countdown::after{content:"";display:block;flex:1;max-width:35px;height:1px;background:#b58b487d}
+.countdown strong{font-size:clamp(20px,5.5vw,32px);font-weight:400;line-height:1}
+.phone{position:absolute;z-index:2;min-height:18px;display:block;border-radius:3px}
+.phone:hover{background:#bf7f4517}
+.phone.a{top:92.5%;left:35.3%;width:20.3%}.phone.b{top:92.5%;left:55.6%;width:23%}
+.phone.c{top:94.75%;left:28%;width:24%}.phone.d{top:94.75%;left:52%;width:24%}
+.footer{background:#761b20;color:#fff3e1;padding:18px 12px max(18px,env(safe-area-inset-bottom));text-align:center;font-family:Georgia,serif}
+.replay{color:#fff3e1;background:transparent;border:1px solid #d9b777;border-radius:100px;padding:10px 20px;cursor:pointer;font-size:14px;letter-spacing:.03em}
+.replay:hover{background:#ffffff14}
+.replay:focus-visible{outline:3px solid #fff6d5;outline-offset:-5px}
+.gate-button:focus-visible{outline:none}
+.gate-button:focus-visible::after{border:2px solid #fff6d5}
+.gate-overlay{display:none;position:fixed;inset:0;z-index:20;background:#250e08;align-items:center;justify-content:center;overflow:hidden;overscroll-behavior:none}
+.js .gate-overlay:not([hidden]){display:flex}
+.gate-stage{
+  width:min(100vw,calc(100vh * .5625),600px);width:min(100vw,calc(100dvh * .5625),600px);
+  aspect-ratio:9/16;position:relative;perspective:1000px;isolation:isolate;background:#613211;
+  box-shadow:0 0 70px #180400aa;
+}
+.gate-back,.leaf,.gate-frame{position:absolute;inset:0;background-size:100% 100%;background-position:center;background-repeat:no-repeat}
+.gate-back{background-image:var(--hero);filter:brightness(.86);transition:filter 1s}
+.leaf,.gate-frame{background-image:var(--gate)}
+.leaf{z-index:2;transition:transform 1.85s cubic-bezier(.24,.63,.28,1),filter 1.3s;backface-visibility:hidden}
+.left{
+  clip-path:polygon(26.4% 90%,26.4% 42%,26.8% 39.1%,28.1% 36.5%,30.6% 33.5%,34% 31.3%,39% 29.1%,44.7% 27.7%,50% 26.8%,50% 90%);
+  transform-origin:26.4% 50%;
+}
+.right{
+  clip-path:polygon(50% 26.8%,55.3% 27.7%,61% 29.1%,66% 31.3%,69.4% 33.5%,71.9% 36.5%,73.2% 39.1%,73.6% 42%,73.6% 90%,50% 90%);
+  transform-origin:73.6% 50%;
+}
+.gate-frame{
+  z-index:3;
+  clip-path:polygon(evenodd,0% 0%,100% 0%,100% 100%,0% 100%,0% 0%,
+  26.4% 90%,26.4% 42%,26.8% 39.1%,28.1% 36.5%,30.6% 33.5%,34% 31.3%,39% 29.1%,44.7% 27.7%,50% 26.8%,55.3% 27.7%,61% 29.1%,66% 31.3%,69.4% 33.5%,71.9% 36.5%,73.2% 39.1%,73.6% 42%,73.6% 90%,26.4% 90%,0% 0%);
+}
+.gate-button{position:absolute;inset:0;width:100%;height:100%;z-index:5;cursor:pointer;background:transparent;border:0;color:white;padding:0;touch-action:manipulation}
+.gate-button::after{content:"";position:absolute;left:21%;right:21%;top:90%;height:5.5%;border-radius:100px;box-shadow:0 0 19px 2px #fff1ac60;animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 26px 5px #fff1ac9c}}
+.opening .gate-button{pointer-events:none;opacity:0;transition:opacity .2s}
+.opening .left{transform:rotateY(86deg);filter:brightness(.69)}
+.opening .right{transform:rotateY(-86deg);filter:brightness(.69)}
+.opening .gate-back{filter:brightness(1)}
+.gate-overlay.opening{animation:exit-gate .65s 1.5s ease both}
+@keyframes exit-gate{from{opacity:1}to{opacity:0}}
+.locked{overflow:hidden;touch-action:none}
+/* Decorative effects overlay the unmodified Illustrator artwork. */
+.ambient{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:4}
+.board-2 .ambient{z-index:1}
+.petal{
+  position:absolute;left:var(--x);top:-6%;width:var(--size);aspect-ratio:1.27;
+  border-radius:64% 36% 62% 38% / 63% 40% 60% 37%;
+  background:radial-gradient(ellipse at 27% 19%,#fff0f4 0%,var(--light) 27%,var(--pink) 65%,var(--dark) 100%);
+  box-shadow:inset 0 -1px 2px #8f28404a,0 1px 2px #511b2033;
+  animation:petal-fall var(--duration) var(--delay) linear infinite;
+  will-change:transform,opacity,top;
+}
+.petal::after{content:"";position:absolute;inset:14% 25% 35% 16%;border-radius:80% 25% 80% 25%;background:linear-gradient(140deg,#fff9fb6b,transparent)}
+@keyframes petal-fall{
+  0%{top:-6%;opacity:0;transform:translateX(0) rotate(var(--r)) rotateY(5deg)}
+  9%{opacity:var(--alpha)}
+  25%{transform:translateX(var(--drift)) rotate(calc(var(--r) + 73deg)) rotateY(46deg)}
+  49%{transform:translateX(calc(var(--drift) * -.42)) rotate(calc(var(--r) + 155deg)) rotateY(-24deg)}
+  74%{transform:translateX(calc(var(--drift) * .7)) rotate(calc(var(--r) + 238deg)) rotateY(55deg);opacity:var(--alpha)}
+  100%{top:104%;opacity:0;transform:translateX(calc(var(--drift) * -.6)) rotate(calc(var(--r) + 315deg)) rotateY(-50deg)}
+}
+.ambient i{pointer-events:none}
+.fixture-glow,.candle-light,.crystal-spark,.lantern-glow{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);mix-blend-mode:screen}
+.fixture-glow{width:24%;aspect-ratio:.85;border-radius:50%;background:radial-gradient(ellipse,#fff7cb75 0%,#ffdc873d 35%,transparent 71%);animation:fixture-shimmer 3.9s var(--delay) ease-in-out infinite;opacity:.2}
+@keyframes fixture-shimmer{0%,100%{opacity:.14;transform:translate(-50%,-50%) scale(.9)}45%{opacity:.55;transform:translate(-50%,-50%) scale(1.07)}65%{opacity:.31}}
+.candle-light{width:2.2%;aspect-ratio:.65;background:radial-gradient(ellipse,#fffefa 0%,#fff2ae90 21%,#ffc76355 42%,transparent 72%);border-radius:50%;animation:candle-flicker 1.9s var(--delay) ease-in-out infinite;transform-origin:50% 70%}
+@keyframes candle-flicker{0%,100%{opacity:.55;transform:translate(-50%,-50%) scale(.85)}20%{opacity:1;transform:translate(-50%,-50%) scale(1.23)}39%{opacity:.66;transform:translate(-50%,-50%) scale(.97)}69%{opacity:.92;transform:translate(-50%,-50%) scale(1.12)}}
+.crystal-spark{width:var(--spark-size);aspect-ratio:1;background:radial-gradient(circle,#fff 0%,#ffefb9 14%,#fff2c566 25%,transparent 61%);animation:crystal-twinkle var(--duration) var(--delay) ease-in-out infinite;opacity:0}
+.crystal-spark::before,.crystal-spark::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 5%,#fff8e2 50%,transparent 95%);clip-path:polygon(0% 50%,46% 43%,50% 0%,54% 43%,100% 50%,54% 57%,50% 100%,46% 57%)}
+.crystal-spark::after{transform:rotate(45deg) scale(.62);opacity:.6}
+@keyframes crystal-twinkle{0%,22%,65%,100%{opacity:0;transform:translate(-50%,-50%) scale(.34) rotate(-15deg)}39%{opacity:.95;transform:translate(-50%,-50%) scale(1.18) rotate(12deg)}49%{opacity:.46;transform:translate(-50%,-50%) scale(.7) rotate(24deg)}}
+.lantern-glow{width:8%;aspect-ratio:.72;border-radius:50%;background:radial-gradient(ellipse,#fff8c584 0%,#ffc34d4a 23%,transparent 70%);animation:lantern-pulse 2.8s var(--delay) ease-in-out infinite}
+@keyframes lantern-pulse{0%,100%{opacity:.35;transform:translate(-50%,-50%) scale(.9)}40%{opacity:.9;transform:translate(-50%,-50%) scale(1.12)}70%{opacity:.48;transform:translate(-50%,-50%) scale(.97)}}
+.ambient.paused i{animation-play-state:paused}
+
+.board.revealed{animation:reveal-board .9s ease-out}
+@keyframes reveal-board{from{filter:brightness(.88)}to{filter:brightness(1)}}
+@media(max-height:450px) and (orientation:landscape){.gate-stage{width:calc(100vh * .5625)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gate-button::after,.gate-overlay.opening,.board.revealed{animation:none}.ambient{display:none}.leaf,.gate-back{transition:none}}
+</style>
+</head>
+<body>
+<main id="invitation" class="invitation">
+  <h1 class="sr-only">Shivam Mishra weds Pranjali Tiwari</h1>
+  <section class="board board-2" aria-label="Wedding announcement">
+    <img src="assets/artboard-2.webp" width="1080" height="1920" fetchpriority="high" alt="Mishra family cordially invites you to the wedding ceremony of their beloved son. Mrs Jyoti and Mr Dilip Mishra. Friday, 29th January 2027, Sun Palace Marriage Hall, Kailash Nagar, Bhagva Chowk, Bhilai, Chhattisgarh 490026.">
+    <div class="ambient" id="hero-effects" aria-hidden="true"></div>
+    <a href="#details" class="scroll-link" aria-label="Scroll to view wedding details"></a>
+  </section>
+  <div id="details" class="details">
+    <section class="board" data-reveal aria-label="Blessings and invitation">
+      <img src="assets/artboard-3.webp" width="1080" height="1920" alt="The wedding invitation, with the heavenly blessings of Late Smt Mithilesh and Late Shri Ramkalp Mishra (Dadaji and Dadiji), Mr and Mrs Vishwambharnath Mishra (Nanaji and Naniji). Request the honour of your presence and blessings to celebrate the wedding ceremony of their son." />
+    </section>
+    <section class="board" data-reveal aria-label="Couple, wedding date and venue">
+      <img src="assets/artboard-4.webp" width="1080" height="1920" loading="lazy" alt="Shivam Mishra, son of Mr and Mrs Dilip Mishra, Madhuban, Vasai (Mumbai), weds Pranjali Tiwari, daughter of Mr and Mrs Shivkant Tiwari, Bhilai (C.G.). Friday, 29th January 2027. Venue: Sun Palace Marriage Hall, Kailash Nagar, Bhagva Chowk, Bhilai (C.G.) 490026. Auspicious wedding functions." />
+      <a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Sun%20Palace%20Marriage%20Hall%2C%20Kailash%20Nagar%2C%20Bhagva%20Chowk%2C%20Bhilai%2C%20Chhattisgarh%20490026">View on Google Maps</a>
+    </section>
+    <section class="board" data-reveal aria-label="Wedding functions and contact details">
+      <img src="assets/artboard-5.webp" width="1080" height="1920" loading="lazy" alt="Haldi and Mehendi: Thursday, 28th January 2027. Baraat and Wedding: Friday, 29th January 2027. Vidaai: Friday, 29th January 2027. Dilip Mishra and Jyoti Mishra. Mobile: 7666552756, 8983576742, 7021738522, 9224195262." />
+      <div class="countdown" id="countdown" hidden><strong id="days"></strong><span id="countdown-label">days until the wedding</span></div>
+      <a href="tel:+917666552756" class="phone a" aria-label="Call 7666552756"></a>
+      <a href="tel:+918983576742" class="phone b" aria-label="Call 8983576742"></a>
+      <a href="tel:+917021738522" class="phone c" aria-label="Call 7021738522"></a>
+      <a href="tel:+919224195262" class="phone d" aria-label="Call 9224195262"></a>
+    </section>
+  </div>
+  <footer class="footer"><button class="replay" type="button" id="replay">Open invitation again</button></footer>
+</main>
+<div class="gate-overlay" id="gate" role="dialog" aria-modal="true" aria-label="Open the wedding invitation" hidden>
+  <div class="gate-stage" id="gate-stage">
+    <div class="gate-back" aria-hidden="true"></div><div class="leaf left" aria-hidden="true"></div><div class="leaf right" aria-hidden="true"></div><div class="gate-frame" aria-hidden="true"></div>
+    <div class="ambient" id="gate-effects" aria-hidden="true"></div>
+    <button type="button" class="gate-button" id="open-gate" aria-label="Tap to open Shivam and Pranjali's wedding invitation"><span class="sr-only">Tap to open</span></button>
+  </div>
+</div>
+<script>
+(() => {
+  const gate = document.getElementById('gate'), stage = document.getElementById('gate-stage'), main = document.getElementById('invitation'), open = document.getElementById('open-gate'), replay = document.getElementById('replay');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let running = false;
+  const gateEffects=document.getElementById('gate-effects'), heroEffects=document.getElementById('hero-effects');
+  const palettes=[
+    ['#ffd0df','#f08eaf','#b94271'],['#fbb5c9','#e96d9e','#a3305b'],
+    ['#ffc4d7','#ec88ae','#c94a7a'],['#ffdfeb','#f8a9c6','#ce6b98']
+  ];
+  function effect(parent,cls,vars){
+    const el=document.createElement('i');el.className=cls;for(const [key,value] of Object.entries(vars)){el.style.setProperty('--'+key,value)}parent.append(el);return el;
+  }
+  function petals(parent,phase){
+    // Petals drift down the perimeter, away from the key invitation copy.
+    for(let i=0;i<24;i++){
+      const lane=(i*17+phase)%27, left=i%2===0;
+      const duration=7.8+((i*17+phase)%52)/10;
+      const [light,pink,dark]=palettes[(i+phase)%palettes.length];
+      effect(parent,'petal',{
+        x:(left?3+lane:71+lane)+'%',size:(1.8+((i*7+phase)%15)/10)+'%',
+        r:((i*49+phase*9)%360)+'deg',duration:duration+'s',delay:(-duration*((i*29+phase*11)%97)/97)+'s',
+        drift:((left?1:-1)*(12+(i*19)%30))+'px',alpha:(.62+((i*9)%34)/100).toFixed(2),light,pink,dark
+      });
+    }
+  }
+  petals(gateEffects,0);petals(heroEffects,4);
+  [[14.2,60.8],[85.8,60.8]].forEach(([x,y],i)=>effect(gateEffects,'lantern-glow',{x:x+'%',y:y+'%',delay:-i*.83+'s'}));
+  // Soft golden illumination follows the two existing chandelier fixtures.
+  [[19.5,10.6],[80.5,10.6]].forEach(([x,y],i)=>effect(heroEffects,'fixture-glow',{x:x+'%',y:y+'%',delay:-i*1.14+'s'}));
+  const candles=[[5.3,7.7],[8.5,8.5],[10.4,6.9],[28.1,6.9],[30.3,8.7],[33.3,7.7],[66.7,7.7],[69.6,8.5],[71.8,6.9],[89.5,6.9],[91.6,8.5],[94.6,7.7]];
+  candles.forEach(([x,y],i)=>effect(heroEffects,'candle-light',{x:x+'%',y:y+'%',delay:-(i*.27)+'s'}));
+  const crystalPoints=[[18.4,4.4],[20.9,6.7],[16.8,8.8],[22.7,10.3],[13.1,12.6],[19.9,13.5],[25.8,12.8],[18.5,16.5],[21.3,18.1],[81.6,4.4],[79.1,6.7],[83.2,8.8],[77.3,10.3],[86.9,12.6],[80.1,13.5],[74.2,12.8],[81.5,16.5],[78.7,18.1]];
+  crystalPoints.forEach(([x,y],i)=>effect(heroEffects,'crystal-spark',{x:x+'%',y:y+'%',duration:(2.5+(i%5)*.35)+'s',delay:-(i*.43)+'s','spark-size':(1.2+(i%3)*.6)+'%'}));
+  // Pause the second board's decorative effects when outside the viewport.
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(entries=>entries.forEach(e=>heroEffects.classList.toggle('paused',!e.isIntersecting)),{threshold:.05}).observe(document.querySelector('.board-2'));
+  }
+  function showGate(){
+    running=false;gate.hidden=false;gate.classList.remove('opening');open.disabled=false;
+    document.documentElement.classList.add('locked');main.inert=true;main.setAttribute('aria-hidden','true');
+    if(location.hash){history.replaceState(null,'',location.pathname+location.search)}
+    window.scrollTo({top:0,behavior:'instant'});open.focus({preventScroll:true});
+  }
+  function finish(){
+    gate.hidden=true;gate.classList.remove('opening');document.documentElement.classList.remove('locked');main.inert=false;main.removeAttribute('aria-hidden');running=false;
+    document.querySelector('.board-2').classList.add('revealed');
+    document.querySelector('.scroll-link').focus({preventScroll:true});
+  }
+  function openGate(){
+    if(running)return;running=true;open.disabled=true;gate.classList.add('opening');
+    if(reduced.matches){finish();return;}
+    window.setTimeout(finish,2160);
+  }
+  open.addEventListener('click',openGate);
+  replay.addEventListener('click',showGate);
+  document.addEventListener('keydown',e=>{if(!gate.hidden&&e.key==='Escape'){e.preventDefault();if(!running)openGate()}});
+  showGate();
+  if('IntersectionObserver' in window&&!reduced.matches){
+    const observer = new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('[data-reveal]').forEach(board=>observer.observe(board));
+  }
+  const days=document.getElementById('days'), label=document.getElementById('countdown-label'), countdown=document.getElementById('countdown');
+  function updateCountdown(){
+    const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date());
+    const read=type=>Number(parts.find(p=>p.type===type).value);
+    const remaining=Math.round((Date.UTC(2027,0,29)-Date.UTC(read('year'),read('month')-1,read('day')))/86400000);
+    if(remaining<0){countdown.style.display='none';return;}
+    days.textContent=remaining===0?'':remaining;
+    label.textContent=remaining===0?'Today is the wedding!':remaining===1?'day until the wedding':'days until the wedding';
+    countdown.hidden=false;countdown.style.display='flex';
+  }
+  updateCountdown();setInterval(updateCountdown,60000);
+})();
+</script>
+</body>
+</html>
